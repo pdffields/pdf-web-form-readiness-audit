@@ -1,0 +1,28 @@
+{
+  "name": "pdf-web-form-readiness-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI to audit PDF forms before publishing as shareable online web forms: inventories text/checkbox/dropdown/signature AcroForm fields, required flags, and legacy XFA blockers.",
+  "type": "module",
+  "bin": {
+    "pdf-web-form-readiness-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "pdf",
+    "web-form",
+    "acroform",
+    "xfa",
+    "forms",
+    "intake",
+    "audit",
+    "cli"
+  ],
+  "author": "PDFFields (https://www.pdffields.com)",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/pdf-to-web-form",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
